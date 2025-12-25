@@ -1,0 +1,5 @@
+{
+  "name": "Viscript AI",
+  "description": "Transform scripts or topics into timed visual storyboards. Automatically divides text into 3-second segments and generates high-quality images for each scene, downloadable as a sequence-ready ZIP file.",
+  "requestFramePermissions": []
+}
